@@ -1,0 +1,4 @@
+instaloader>=4.12
+openai-whisper>=20231117
+ffmpeg-python>=0.2.0
+imageio-ffmpeg>=0.5.1
